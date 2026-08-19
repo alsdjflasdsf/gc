@@ -1,0 +1,8 @@
+pyTelegramBotAPI
+psycopg2-binary
+pyrogram
+tgcrypto
+qrcode
+pillow
+opencv-python-headless
+numpy
